@@ -11,7 +11,8 @@ is_active=True
 p=None
 
 # print("Name is: ",name, "age is: ", age)
-# print(number,temp)
+# print(number)
+# print(temp)
 
 # data type
 # print(type(name))
@@ -22,20 +23,21 @@ p=None
 # print(type(p))
 
 
-fruits = ["Apple", "Banana", "Mango"]
-colors = ("Red", "Green", "Blue")
+fruits = ["Apple", "Banana", "Mango"]  # list
+colors = ("Red", "Green", "Blue")  # tuple
 
 # print(type(fruits))
+# print(type(colors))
 
 
 user = {
     "name": "Hemant",
     "age": 25,
     "city": "Ahmedabad"
-}
-# print(type(user))
+} # dictionary
+# print(type(user)) 
 
-num = {10,10,20,20,30,40,50}
+num = {10,10,20,20,30,40,50}  # set
 # print(type(num))
 
 # type conversion
@@ -81,8 +83,10 @@ multiline comment
 
 o=(23,)
 s=(23,)
-print(o == s)
-print(o is s)
+# print(o == s)
+# print(o is s)
+# print("id of o: ", id(o))
+# print("id of s: ", id(s))
 
 # Why o is s is True Here
 # • Small Integer Caching: Python caches integers from -5 to 256 when the interpreter starts up to save memory and speed up execution.
@@ -90,3 +94,10 @@ print(o is s)
 # Avoid "is" for numbers and strings.
 
 
+
+
+
+
+t = (1, [2, 3])
+t[0]= 15
+print(t)

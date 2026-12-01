@@ -1,0 +1,11 @@
+- this folder is for mysql database structure
+- SQLAlchemy ORM models (Base) defining the MySQL 
+tables, columns, types, defaults, primary keys, indexes, 
+and relationships (users and refresh_tokens).
+
+
+Schema in context of SQL
+Schema is - Table structure, columns, keys, relationships
+
+Model in context of fastapi
+Model is - SQLAlchemy table definitions

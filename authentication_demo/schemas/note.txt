@@ -1,0 +1,2 @@
+- this folder is for pydantic model
+- for validating API request response
